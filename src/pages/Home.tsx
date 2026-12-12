@@ -106,14 +106,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     image: "/images/equipo/Rocio-Garcia.jpg",
     initials: "RG",
   },
-  {
-    id: 5,
-    name: "Cynthia Quinteros",
-    role: "Jefa de Operaciones (COO - Chief Operating Officer)",
-    image: "/images/equipo/Cynthia-Quinteros.jpg",
-    initials: "CQ",
-  },
-  {
+    {
     id: 6,
     name: "Marina Larrosa",
     role: "Directora de Relaciones Institucionales y Asuntos Públicos",
