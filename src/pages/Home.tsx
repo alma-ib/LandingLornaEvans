@@ -113,7 +113,14 @@ const TEAM_MEMBERS: TeamMember[] = [
     image: "/images/equipo/Rocio-Garcia.jpg",
     initials: "RG",
   },
-    {
+     {
+    id: 5,
+    name: "Alvaro Ducas",
+    role: "Miembro de la Comisión Directiva",
+    image: "/images/equipo/Alvaro-Ducas.jpg",
+    initials: "AD",
+  },
+  {
     id: 6,
     name: "Marina Larrosa",
     role: "Directora de Relaciones Institucionales y Asuntos Públicos",
