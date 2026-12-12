@@ -85,6 +85,13 @@ const TEAM_MEMBERS: TeamMember[] = [
     image: "/images/equipo/lorna-evans.jpg",
     initials: "LE",
   },
+    {
+    id: 7,
+    name: "Ivanna Wilson",
+    role: "Vicepresidente",
+    image: "/images/equipo/Ivanna-Wilson.jpg",
+    initials: "IW",
+  },
   {
     id: 2,
     name: "Diego Larrosa",
@@ -113,13 +120,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     image: "/images/equipo/Marina-Larrosa.jpg",
     initials: "ML",
   },
-  {
-    id: 7,
-    name: "Ivanna Wilson",
-    role: "Vicepresidente",
-    image: "/images/equipo/Ivanna-Wilson.jpg",
-    initials: "IW",
-  },
+
 ];
 export const Home: React.FC = () => {
   const [isAutoplayPaused, setIsAutoplayPaused] = useState(false);
