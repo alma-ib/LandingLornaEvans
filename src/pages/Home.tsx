@@ -116,7 +116,7 @@ const TEAM_MEMBERS: TeamMember[] = [
      {
     id: 5,
     name: "Alvaro Ducas",
-    role: "Miembro de la Comision Directiva / Director del Comité de Gobernanza, Etica y Nominaciones",
+    role: "Miembro de la Comisión Directiva / Director del Comité de Gobernanza, Etica y Nominaciones",
     image: "/images/equipo/Alvaro-Ducas.jpeg",
     initials: "AD",
   },
