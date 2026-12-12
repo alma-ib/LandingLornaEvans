@@ -81,7 +81,7 @@ const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 1,
     name: "Lorna A. Evans",
-    role: "Presidente",
+    role: "Presidente / Directora del Comité de Medicina Aeroespacial",
     image: "/images/equipo/lorna-evans.jpg",
     initials: "LE",
   },
