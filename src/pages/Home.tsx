@@ -117,7 +117,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 5,
     name: "Alvaro Ducas",
     role: "Miembro de la Comisión Directiva",
-    image: "/images/equipo/Alvaro-Ducas.jpg",
+    image: "/images/equipo/Alvaro-Ducas.jpeg",
     initials: "AD",
   },
   {
