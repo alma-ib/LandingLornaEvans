@@ -70,7 +70,7 @@ export const Hero: React.FC = () => {
       <div className="hero-container">
         <div className="hero-text">
           <h1 className="hero-title">De Argentina a la NASA, con la Luna en la mira</h1>
-          <p className="hero-subtitle">Médica aeroespacial, referente científica y futura protagonista de las próximas misiones espaciales.</p>
+          <p className="hero-subtitle">Médica investigadora en medicina aeroespacial, referente científica e impulsora de la investigación médica para la exploración espacial.</p>
           <button className="cta-button" onClick={scrollToSlides}>
             Conocé su Historia
           </button>
