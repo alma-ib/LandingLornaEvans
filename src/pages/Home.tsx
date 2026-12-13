@@ -102,7 +102,7 @@ const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 3,
     name: "Gustavo Persak",
-    role: "Secretario",
+    role: "Secretario\nDirector de Tecnología",
     image: "/images/equipo/Gustavo-Persak.jpg",
     initials: "GP",
   },
@@ -116,7 +116,7 @@ const TEAM_MEMBERS: TeamMember[] = [
      {
     id: 5,
     name: "Alvaro Ducas",
-    role: "Director del Comité de Gobernanza, Etica y Nominaciones",
+    role: "Director del Comité de Gobernanza, Ética y Nominaciones",
     image: "/images/equipo/Alvaro-Ducas.jpeg",
     initials: "AD",
   },
