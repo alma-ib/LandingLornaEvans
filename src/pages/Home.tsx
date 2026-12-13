@@ -529,6 +529,7 @@ export const Home: React.FC = () => {
             científico, tecnológico y educativo del sector
             aeroespacial latinoamericano.
           </p>
+          <h3 className="reveal" style={{ textAlign: 'center', marginBottom: '2rem', fontSize: '1.5rem', fontWeight: 600 }}>Comisión Directiva</h3>
 
           <div className="team-grid">
             {TEAM_MEMBERS.map((member, index) => (
