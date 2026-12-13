@@ -81,7 +81,7 @@ const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 1,
     name: "Lorna A. Evans",
-    role: "Presidente / Directora del Comité de Medicina Aeroespacial",
+    role: "Presidente\nDirectora del Comité de Medicina Aeroespacial",
     image: "/images/equipo/lorna-evans.jpg",
     initials: "LE",
   },
@@ -557,7 +557,7 @@ export const Home: React.FC = () => {
 
                 <div className="team-info">
                   <h3>{member.name}</h3>
-                  <p>{member.role}</p>
+                  <p style={{ whiteSpace: 'pre-line' }}>{member.role}</p>
                 </div>
 
               </article>
