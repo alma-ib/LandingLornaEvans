@@ -38,7 +38,20 @@ export const InscriptionForm: React.FC<InscriptionFormProps> = ({ table, itemId,
       setError('No pudimos enviar tu inscripción. Probá de nuevo en un momento.');
       return;
     }
-
+ try {
+      await fetch('/api/send-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: [firstName, lastName].filter(Boolean).join(' '),
+          email,
+          origen: itemTitle || 'Inscripción / Contacto Web',
+          mensaje: message,
+        }),
+      });
+    } catch (e) {
+      console.error('Error enviando notificación por email:', e);
+    }
     setSubmitted(true);
   };
 
