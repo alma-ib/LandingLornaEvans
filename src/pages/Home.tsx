@@ -219,7 +219,20 @@ export const Home: React.FC = () => {
       setContactError('No pudimos enviar tu mensaje. Probá de nuevo en un momento.');
       return;
     }
-
+try {
+      await fetch('/api/send-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: [contactNombre, contactApellido].filter(Boolean).join(' '),
+          email: contactEmail,
+          origen: contactMotivo ? `Contacto: ${contactMotivo}` : 'Formulario de Contacto Web',
+          mensaje: contactMensaje,
+        }),
+      });
+    } catch (e) {
+      console.error('Error enviando notificación por email:', e);
+    }
     setContactSubmitted(true);
     setContactNombre("");
     setContactApellido("");
